@@ -3,4 +3,43 @@
 .container {
     font-family: Arial, sans-serif;
     padding: 20px;
+    background-color: green;
+    color: brown;
+}
+
+.cabecalho p{
+    background-color: #abcabc;
+    text-align: center;
+}
+
+.titulo-principal {
+    color: blueviolet;
+    font-weight: bold;
+    font-size: 32px;
+}
+
+.subtitulo {
+    color: blue;
+}
+
+.conteudo {
+    background-color: aqua;
+    color: fuchsia;
+}
+
+.conteudo p {
+    color: #E4005A;
+    font-size: 42px;
+}
+
+.conteudo p:nth-of-type(3){
+    color: purple;
+    vertical-align: sub;
+    font-size: 20px;
+}
+
+@media (max-width: 480px) {
+    .container {
+        background-color: #ADD8E6;
+    }
 }
